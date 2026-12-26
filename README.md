@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/hero-dark.png">
-  <img src="images/hero-light.png" alt="Katakata. How typing sounds in Japanese. Mechanical keyboard sounds for your Mac. The menu bar panel shows the selected sound, the volume and ten keyboard sounds.">
+  <img src="images/hero-light.png" alt="Katakata. How typing sounds in Japanese. Mechanical keyboard sounds for your Mac. The menu bar panel shows the selected sound, the volume and thirteen keyboard sounds.">
 </picture>
 
 <h1 align="center">Katakata</h1>
@@ -15,7 +15,7 @@
   <a href="https://crdksnn.github.io/katakata/support.html">Support</a> &nbsp;·&nbsp; <a href="https://crdksnn.github.io/katakata/privacy.html">Privacy Policy</a>
 </p>
 
-## Ten keyboards to choose from
+## Thirteen keyboards to choose from
 
 <table>
   <tr>
@@ -31,6 +31,11 @@
     <td align="center" valign="top" width="20%"><img src="images/sound-marbly.png" width="56" alt="Turquoise key with a ramune bottle"><br><b>Marbly</b><br>コロコロ<br><sub>Round and glossy</sub></td>
     <td align="center" valign="top" width="20%"><img src="images/sound-mahjong.png" width="56" alt="Dark green key with a mahjong tile"><br><b>Mahjong</b><br>ジャラジャラ<br><sub>Like shuffled tiles</sub></td>
     <td align="center" valign="top" width="20%"><img src="images/sound-glassy.png" width="56" alt="Purple key with a goldfish"><br><b>Glassy</b><br>サラサラ<br><sub>Clean and smooth</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="20%"><img src="images/sound-crispy.png" width="56" alt="Brown key with a rice cracker"><br><b>Crispy</b><br>サクサク<br><sub>Light and crunchy</sub></td>
+    <td align="center" valign="top" width="20%"><img src="images/sound-snappy.png" width="56" alt="Dark blue key with a sparkler"><br><b>Snappy</b><br>パチパチ<br><sub>Quick, dry snap</sub></td>
+    <td align="center" valign="top" width="20%"><img src="images/sound-cozy.png" width="56" alt="Light gray key with a hot spring symbol"><br><b>Cozy</b><br>ホカホカ<br><sub>Warm and mellow</sub></td>
   </tr>
 </table>
 
