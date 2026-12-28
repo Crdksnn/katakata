@@ -32,3 +32,5 @@ li { margin-bottom: 6px; }
 .box > :last-child { margin-bottom: 0; }
 kbd { font: inherit; font-size: 14px; padding: 2px 7px; border: 1px solid var(--line); border-radius: 5px; background: var(--card); }
 footer { margin-top: 56px; padding-top: 20px; padding-bottom: 48px; border-top: 1px solid var(--line); }
+:lang(ja) { line-break: strict; }
+:lang(ja) h1, :lang(ja) h2 { word-break: auto-phrase; letter-spacing: 0; }
