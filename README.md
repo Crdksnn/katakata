@@ -58,4 +58,8 @@ What you type is never saved or sent anywhere. Katakata has no internet access, 
 
 Most problems are solved on the [support page](https://crdksnn.github.io/katakata/support.html). You can also write to [crdksnn@gmail.com](mailto:crdksnn@gmail.com).
 
+## Support Katakata
+
+Katakata is free. If you enjoy it, you can support its development on [GitHub Sponsors](https://github.com/sponsors/Crdksnn).
+
 <sub>Katakata needs macOS 14 or later. Pausing during calls needs macOS 14.2 or later. © 2026 sinanovich</sub>
