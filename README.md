@@ -12,6 +12,7 @@
 
 <p align="center">
   Free. Coming soon to the Mac App Store.<br>
+  <a href="https://katakataapp.com">Hear the sounds on katakataapp.com</a><br>
   <a href="https://crdksnn.github.io/katakata/support.html">Support</a> &nbsp;·&nbsp; <a href="https://crdksnn.github.io/katakata/privacy.html">Privacy Policy</a>
 </p>
 
