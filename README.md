@@ -7,11 +7,12 @@
 
 <p align="center">
   <b>Katakata (カタカタ) is how typing sounds in Japanese.</b><br>
-  It's also a small menu bar app that plays a mechanical keyboard sound every time you press a key on your Mac.
+  It's also a keyboard sound app for Mac. Every key you press sounds like a mechanical keyboard.
 </p>
 
 <p align="center">
   Free. Coming soon to the Mac App Store.<br>
+  <a href="https://katakataapp.com">Hear the sounds on katakataapp.com</a><br>
   <a href="https://crdksnn.github.io/katakata/support.html">Support</a> &nbsp;·&nbsp; <a href="https://crdksnn.github.io/katakata/privacy.html">Privacy Policy</a>
 </p>
 
